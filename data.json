@@ -1,0 +1,213 @@
+[
+  {
+    "nome": "JavaScript",
+    "descricao": " O JS é a linguagem da web",
+    "data_criacao": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+  },
+  {
+    "nome": "Python",
+    "descricao": "O Python é a linguagem da ciência de dados e IA",
+    "data_criacao": 1991,
+    "link": "https://docs.python.org/pt-br/3.14/"
+  },
+  {
+    "nome": "Java",
+    "descricao": "Java é uma linguagem de programação orientada a objetos, amplamente utilizada para aplicações corporativas e desenvolvimento Android.",
+    "data_criacao": 1995,
+    "link": "https://docs.oracle.com/en/java/"
+  },
+  {
+    "nome": "C#",
+    "descricao": "C# é uma linguagem de programação moderna, orientada a objetos, desenvolvida pela Microsoft para a plataforma .NET.",
+    "data_criacao": 2000,
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+  },
+  {
+    "nome": "Go",
+    "descricao": "Go (ou Golang) é uma linguagem de programação de código aberto criada pelo Google, focada em performance e concorrência.",
+    "data_criacao": 2009,
+    "link": "https://go.dev/doc/"
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Um superset tipado de JavaScript que compila para JavaScript puro. Melhora a manutenibilidade de grandes bases de código.",
+    "data_criacao": 2012,
+    "link": "https://www.typescriptlang.org/"
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Rust é uma linguagem de programação de sistemas que se concentra em velocidade, segurança de memória e paralelismo.",
+    "data_criacao": 2010,
+    "link": "https://www.rust-lang.org/pt-BR/learn"
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Kotlin é uma linguagem de programação moderna e multiplataforma, desenvolvida pela JetBrains. É a linguagem preferida para o desenvolvimento Android.",
+    "data_criacao": 2011,
+    "link": "https://kotlinlang.org/docs/home.html"
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Swift é uma linguagem de programação poderosa e intuitiva para macOS, iOS, watchOS e tvOS, criada pela Apple.",
+    "data_criacao": 2014,
+    "link": "https://developer.apple.com/swift/"
+  },
+  {
+    "nome": "PHP",
+    "descricao": "PHP é uma linguagem de script de uso geral, especialmente adequada para o desenvolvimento web.",
+    "data_criacao": 1995,
+    "link": "https://www.php.net/manual/pt_BR/"
+  },
+  {
+    "nome": "React",
+    "descricao": "Uma biblioteca JavaScript para construir interfaces de usuário, mantida pelo Facebook e uma comunidade de desenvolvedores individuais e empresas.",
+    "data_criacao": 2013,
+    "link": "https://reactjs.org/"
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo para a construção de interfaces de usuário. É projetado para ser adaptável e fácil de integrar em projetos.",
+    "data_criacao": 2014,
+    "link": "https://vuejs.org/"
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Plataforma e framework para construir Single Page Applications (SPAs) complexas e escaláveis, mantida pelo Google.",
+    "data_criacao": 2016,
+    "link": "https://angular.io/"
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Um ambiente de tempo de execução (runtime) que permite a execução de código fora do navegador, comumente usado para desenvolvimento backend.",
+    "data_criacao": 2009,
+    "link": "https://nodejs.org/"
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, conhecido por sua flexibilidade e escalabilidade horizontal.",
+    "data_criacao": 2009,
+    "link": "https://www.mongodb.com/"
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Um poderoso sistema de banco de dados relacional objeto-orientado de código aberto, conhecido por sua robustez e conformidade com padrões SQL.",
+    "data_criacao": 1996,
+    "link": "https://www.postgresql.org/"
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma que utiliza contêineres leves e portáteis para empacotar e distribuir aplicações e suas dependências de forma consistente.",
+    "data_criacao": 2013,
+    "link": "https://www.docker.com/"
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Sistema de orquestração de contêineres open-source que automatiza a implantação, escala e gerenciamento de aplicações conteinerizadas.",
+    "data_criacao": 2014,
+    "link": "https://kubernetes.io/"
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de infraestrutura de forma declarativa.",
+    "data_criacao": 2014,
+    "link": "https://www.terraform.io/"
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Um framework/compilador que move o trabalho reativo do navegador para a etapa de compilação, resultando em código otimizado e rápido.",
+    "data_criacao": 2016,
+    "link": "https://svelte.dev/"
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Framework de React para produção que facilita a criação de aplicações full-stack com Server-Side Rendering (SSR) e otimizações.",
+    "data_criacao": 2016,
+    "link": "https://nextjs.org/"
+  },
+  {
+    "nome": "NestJS",
+    "descricao": "Framework progressivo para Node.js que utiliza a arquitetura modular e conceitos de Angular para construir aplicações server-side eficientes.",
+    "data_criacao": 2017,
+    "link": "https://nestjs.com/"
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Banco de dados em memória de código aberto, usado como cache, broker de mensagens e armazenador de estrutura de dados.",
+    "data_criacao": 2009,
+    "link": "https://redis.io/"
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta e manipulação de dados para APIs, permitindo que os clientes solicitem exatamente os dados de que precisam.",
+    "data_criacao": 2015,
+    "link": "https://graphql.org/"
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming distribuída tolerante a falhas, projetada para processar grandes volumes de dados em tempo real.",
+    "data_criacao": 2011,
+    "link": "https://kafka.apache.org/"
+  },
+  {
+    "nome": "Prometheus",
+    "descricao": "Sistema de monitoramento e alerta open-source, ideal para coletar métricas de sistemas distribuídos e infraestruturas.",
+    "data_criacao": 2012,
+    "link": "https://prometheus.io/"
+  },
+  {
+    "nome": "Git",
+    "descricao": "Sistema de controle de versão distribuído amplamente utilizado para rastrear mudanças no código-fonte durante o desenvolvimento de software.",
+    "data_criacao": 2005,
+    "link": "https://git-scm.com/"
+  },
+  {
+    "nome": "Jenkins",
+    "descricao": "Servidor de automação open-source que auxilia na orquestração de pipelines de Integração Contínua (CI) e Entrega Contínua (CD).",
+    "data_criacao": 2011,
+    "link": "https://www.jenkins.io/"
+  },
+  {
+    "nome": "FastAPI",
+    "descricao": "Framework web moderno e rápido para construir APIs, baseado em tipagem e assincronicidade (async/await).",
+    "data_criacao": 2018,
+    "link": "https://fastapi.tiangolo.com/"
+  },
+  {
+    "nome": "Elixir",
+    "descricao": "Linguagem de programação funcional e distribuída que roda na Erlang Virtual Machine (BEAM), focada em alta disponibilidade e concorrência.",
+    "data_criacao": 2012,
+    "link": "https://elixir-lang.org/"
+  },
+  {
+    "nome": "Scala",
+    "descricao": "Linguagem de programação que combina paradigmas orientados a objetos e funcionais, rodando na Java Virtual Machine (JVM).",
+    "data_criacao": 2004,
+    "link": "https://www.scala-lang.org/"
+  },
+  {
+    "nome": "Haskell",
+    "descricao": "Linguagem de programação puramente funcional e tipada estaticamente, conhecida por seu rigor e avaliação preguiçosa.",
+    "data_criacao": 1990,
+    "link": "https://www.haskell.org/"
+  },
+  {
+    "nome": "Solidity",
+    "descricao": "Linguagem de programação orientada a contratos para escrever smart contracts que são executados na Ethereum Virtual Machine (EVM).",
+    "data_criacao": 2014,
+    "link": "https://docs.soliditylang.org/"
+  },
+  {
+    "nome": "Figma",
+    "descricao": "Editor de gráficos vetoriais e ferramenta de prototipagem baseada em nuvem, amplamente utilizada por designers de UI/UX.",
+    "data_criacao": 2016,
+    "link": "https://www.figma.com/"
+    
+  },
+  {
+    "nome": "Vercel",
+    "descricao": "Plataforma de hospedagem e desenvolvimento baseada em nuvem, otimizada para aplicações frontend modernas, como Next.js.",
+    "data_criacao": 2015,
+    "link": "https://vercel.com/"
+  }
+]
